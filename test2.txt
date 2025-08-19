@@ -1,0 +1,5 @@
+test git xyz ^X
+^X:wq
+:wq
+:wq 
+
